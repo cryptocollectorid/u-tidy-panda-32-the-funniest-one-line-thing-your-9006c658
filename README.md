@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/cryptocollectorid/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
 [![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/cryptocollectorid/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
 
-A dying laptop's last words, written to `entry.txt`: "Don't worry, your embarrassing 3 a.m. search history dies with me. You're welcome, and also: wow."
+A dying laptop's last words, written to `entry.txt`: "Your 3 a.m. searches die with me. You're welcome. Also, wow."
 
 ## Run it
 
